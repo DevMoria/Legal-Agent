@@ -1,1 +1,1 @@
-# Legacy-Agent
+# Legal-Agent
